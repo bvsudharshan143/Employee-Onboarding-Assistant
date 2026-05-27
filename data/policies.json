@@ -1,0 +1,37 @@
+[
+  {
+    "id": "work-hours",
+    "title": "Work Hours & Remote Work Policy",
+    "category": "General",
+    "content": "Our core working hours are 9:00 AM to 6:00 PM local time, Monday through Friday, including a one-hour lunch break. We support a hybrid work model where employees are expected to work from the office at least 2 days a week (typically Tuesdays and Thursdays) and can work remotely for the remaining 3 days. Any adjustment to this schedule should be discussed and agreed upon with your direct manager. Standard weekly working hours total 40 hours.",
+    "keywords": ["hours", "remote", "hybrid", "work", "office", "schedule", "time", "friday", "monday", "lunch"]
+  },
+  {
+    "id": "leave-policy",
+    "title": "Leave & Time Off",
+    "category": "HR",
+    "content": "Full-time employees are entitled to 15 days of paid annual leave (vacation), accrued monthly at a rate of 1.25 days. Additionally, we provide 10 days of paid sick leave and 5 days of personal emergency leave per calendar year. Paid time off (PTO) requests should be submitted via the HR portal (Workday) at least two weeks in advance for planned leaves, and approved by your manager. Unused annual leave up to 5 days can be carried over to the next calendar year.",
+    "keywords": ["leave", "time off", "pto", "vacation", "sick", "holiday", "emergency", "workday", "carry over", "annual"]
+  },
+  {
+    "id": "equipment-setup",
+    "title": "Equipment & IT Setup",
+    "category": "IT",
+    "content": "Every new employee is provided with a company laptop (choice of MacBook Pro 16\" or ThinkPad X1 Carbon) along with a monitor, keyboard, and mouse. You will receive an IT onboarding email on your first day containing your login credentials for email, Slack, and Github. We also provide a one-time home office setup reimbursement of up to $500 for ergonomic chairs, desks, or other accessories. Expense requests must be submitted with receipts through Expensify within your first 30 days.",
+    "keywords": ["laptop", "computer", "macbook", "thinkpad", "it", "slack", "github", "reimbursement", "office", "desk", "chair", "expensify"]
+  },
+  {
+    "id": "benefits-insurance",
+    "title": "Health & Wellness Benefits",
+    "category": "Benefits",
+    "content": "We offer comprehensive health, dental, and vision insurance starting from your first day of employment. The premium is 100% covered for the employee and 50% covered for dependents. In addition, we provide a $50 monthly wellness stipend which can be used for gym memberships, fitness classes, or mental health apps. You will receive an enrollment email from our benefits provider, BlueCross, during your first week. You have 30 days to complete your enrollment.",
+    "keywords": ["health", "dental", "vision", "insurance", "bluecross", "benefits", "wellness", "stipend", "gym", "medical", "doctor"]
+  },
+  {
+    "id": "code-of-conduct",
+    "title": "Code of Conduct & Compliance",
+    "category": "Compliance",
+    "content": "We are committed to maintaining a safe, inclusive, and respectful workplace for everyone. Discrimination, harassment, or retaliation of any kind is strictly prohibited. All employees must complete the Mandatory Security Awareness and Prevention of Harassment training modules within their first 15 days. For any grievances, you can contact the HR department directly or submit an anonymous report through our Ethics Portal. Confidentiality of client and company data must be maintained at all times as per your signed NDA.",
+    "keywords": ["conduct", "harassment", "training", "security", "ethics", "grievance", "nda", "confidentiality", "compliance", "rules", "discrimination"]
+  }
+]

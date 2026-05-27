@@ -1,0 +1,172 @@
+[
+  {
+    "id": "task-nda",
+    "title": "Submit Signed NDA & Contract",
+    "description": "Read, sign, and upload your Employment Agreement and Non-Disclosure Agreement (NDA) via the DocuSign link sent to your personal email.",
+    "category": "Compliance",
+    "due_day": 1,
+    "priority": "High",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-i9",
+    "title": "Complete Identity Verification (Form I-9)",
+    "description": "Present original physical documents to HR for your employment eligibility verification.",
+    "category": "Compliance",
+    "due_day": 3,
+    "priority": "High",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-credentials",
+    "title": "Activate Company Accounts",
+    "description": "Follow instructions in your IT onboarding email to activate your company Gmail, Slack, and Zoom accounts. Set up Multi-Factor Authentication (MFA).",
+    "category": "IT Setup",
+    "due_day": 1,
+    "priority": "High",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-laptop",
+    "title": "Setup Workstation & Laptop",
+    "description": "Configure your new company laptop, install required security patches, and verify internet and VPN connection.",
+    "category": "IT Setup",
+    "due_day": 2,
+    "priority": "Medium",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-benefits",
+    "title": "Enroll in Health Benefits Plan",
+    "description": "Review the medical, dental, and vision insurance plans and submit your choices on the BlueCross portal.",
+    "category": "HR",
+    "due_day": 7,
+    "priority": "Medium",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-harassment",
+    "title": "Complete Harassment Prevention Training",
+    "description": "Watch the interactive video module on the LMS and pass the short quiz at the end.",
+    "category": "Compliance",
+    "due_day": 14,
+    "priority": "High",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-security",
+    "title": "Complete Security Awareness Training",
+    "description": "Learn about phishing, data handling guidelines, and general security protocols.",
+    "category": "Compliance",
+    "due_day": 10,
+    "priority": "High",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-manager-1on1",
+    "title": "1-on-1 Meet with Your Manager",
+    "description": "Schedule a brief 30-minute sync with your manager to align on goals, team structure, and immediate tasks.",
+    "category": "General",
+    "due_day": 2,
+    "priority": "High",
+    "completed": false,
+    "department": "General"
+  },
+  {
+    "id": "task-github-ssh",
+    "title": "Setup SSH Keys & Git Access",
+    "description": "Configure SSH keys on your laptop, add them to your GitHub profile, and request access to company repositories.",
+    "category": "IT Setup",
+    "due_day": 2,
+    "priority": "High",
+    "completed": false,
+    "department": "Engineering"
+  },
+  {
+    "id": "task-dev-env",
+    "title": "Initialize Local Development Environment",
+    "description": "Clone the main codebase, install dependencies (Docker, Node, Python, etc.), and verify you can run tests locally.",
+    "category": "IT Setup",
+    "due_day": 4,
+    "priority": "Medium",
+    "completed": false,
+    "department": "Engineering"
+  },
+  {
+    "id": "task-architecture",
+    "title": "Review System Architecture Document",
+    "description": "Read the engineering wiki pages describing our backend microservices and database schemas.",
+    "category": "General",
+    "due_day": 5,
+    "priority": "Low",
+    "completed": false,
+    "department": "Engineering"
+  },
+  {
+    "id": "task-hr-tools",
+    "title": "Setup HR Information Systems (HRIS)",
+    "description": "Get familiar with Workday, Lattice for performance reviews, and BambooHR for leaves.",
+    "category": "IT Setup",
+    "due_day": 3,
+    "priority": "Medium",
+    "completed": false,
+    "department": "HR"
+  },
+  {
+    "id": "task-hr-intro",
+    "title": "Shadow HR Onboarding Session",
+    "description": "Join one of the live weekly employee onboarding calls to understand the flow and common questions.",
+    "category": "General",
+    "due_day": 5,
+    "priority": "Medium",
+    "completed": false,
+    "department": "HR"
+  },
+  {
+    "id": "task-crm-setup",
+    "title": "Setup Salesforce & Sales Tools",
+    "description": "Verify your access to Salesforce, LinkedIn Sales Navigator, and ZoomInfo. Complete the basics tutorial.",
+    "category": "IT Setup",
+    "due_day": 2,
+    "priority": "High",
+    "completed": false,
+    "department": "Sales"
+  },
+  {
+    "id": "task-sales-playbook",
+    "title": "Read Product Sales Playbook",
+    "description": "Go through our core pitching decks, pricing sheets, and competitive analysis overview.",
+    "category": "General",
+    "due_day": 4,
+    "priority": "Medium",
+    "completed": false,
+    "department": "Sales"
+  },
+  {
+    "id": "task-figma-access",
+    "title": "Setup Figma & Design Libraries",
+    "description": "Request edit access to our design system file and marketing design libraries on Figma.",
+    "category": "IT Setup",
+    "due_day": 2,
+    "priority": "High",
+    "completed": false,
+    "department": "Design"
+  },
+  {
+    "id": "task-brand-guidelines",
+    "title": "Review Brand & Style Guidelines",
+    "description": "Familiarize yourself with company typography, logo usage, color palettes, and copywriting voice guidelines.",
+    "category": "General",
+    "due_day": 3,
+    "priority": "Medium",
+    "completed": false,
+    "department": "Design"
+  }
+]
